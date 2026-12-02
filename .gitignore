@@ -477,3 +477,6 @@ ASALocalRun/
 .localhistory/
 
 # End of https://www.gitignore.io/api/archives,linux,xcode,macos,windows,visualstudio,premake-gmake
+
+# Hand-written Makefile for the Audacity (LV2) build
+!AudacityPlugin/Makefile
